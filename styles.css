@@ -1,0 +1,316 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f7fa;
+    color: #2c3e50;
+    line-height: 1.6;
+    display: flex;
+}
+
+/* Navegação */
+.navegação {
+    width: 250px;
+    height: 100vh;
+    background-color: #ffffff;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 2rem 1rem;
+    z-index: 100;
+    transition: transform 0.3s ease;
+}
+
+.navegação .logotipo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4a90e2;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.navegação ul {
+    list-style: none;
+}
+
+.navegação ul li {
+    margin-bottom: 1rem;
+}
+
+.navegação ul li a {
+    text-decoration: none;
+    color: #2c3e50;
+    display: block;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navegação ul li a:hover {
+    background-color: #4a90e2;
+    color: #ffffff;
+}
+
+/* Main content */
+main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+}
+
+/* Hero */
+#hero {
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+    color: #ffffff;
+    text-align: center;
+    padding: 8rem 2rem;
+}
+
+.conteudo-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.conteudo-hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+/* Seções */
+section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#about {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 3rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.foto-perfil {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Habilidades */
+.lista-habilidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.item-habilidade {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.item-habilidade:hover {
+    transform: translateY(-5px);
+}
+
+.icone-habilidade {
+    font-size: 2rem;
+}
+
+.info-habilidade {
+    flex: 1;
+}
+
+.barra-progresso {
+    background-color: #f5f7fa;
+    border-radius: 5px;
+    height: 8px;
+    margin-top: 0.5rem;
+    overflow: hidden;
+}
+
+.progresso {
+    height: 100%;
+    background: linear-gradient(90deg, #4a90e2, #e94b3c);
+    border-radius: 5px;
+    transition: width 1s ease-in-out;
+}
+
+/* Disponibilidade */
+.tabela-disponibilidade {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tabela-disponibilidade th, .tabela-disponibilidade td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #f5f7fa;
+}
+
+.tabela-disponibilidade th {
+    background-color: #4a90e2;
+    color: #ffffff;
+}
+
+/* Projetos */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.cartao-projeto {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cartao-projeto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cartao-projeto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Contato */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+input, textarea {
+    padding: 1rem;
+    border: 1px solid #f5f7fa;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+}
+
+input:focus, textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+.botao {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: linear-gradient(45deg, #4a90e2, #e94b3c);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(74, 144, 226, 0.4);
+}
+
+/* Redes sociais */
+.redes-sociais {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.link-rede {
+    margin: 0 10px;
+    color: #4a90e2;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.link-rede:hover {
+    color: #e94b3c;
+}
+
+/* Horários */
+.horarios {
+    margin-top: 2rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-top: 1px solid #f5f7fa;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .navegação {
+        transform: translateX(-100%);
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 1rem;
+    }
+    
+    .navegação ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    
+    .navegação ul li {
+        margin-bottom: 0;
+    }
+    
+    main {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    #about {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .conteudo-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .lista-habilidades {
+        grid-template-columns: 1fr;
+    }
+    
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+}
